@@ -2,13 +2,32 @@
 
 *Cherry-picked and paraphrased from [here](https://spin.atomicobject.com/2020/01/24/new-software-project-questions/)*
 
-### 1. What problem am I trying to solve? Why?
+**1. What problem am I trying to solve? Why?**
 
-> Whenever I play in a tabletop role-playing game (Dungeons and Dragons, etc.), I take voluminous notes. The other players and even GMs have said they find my notes useful, since I tend to take note of names, places, times, details, and funny dialogue that would otherwise be forgotten. So, I decided I'd like to clean them up and publish them for easy access.  
-> 
-> My objectives 
+Whenever I play in a tabletop role-playing game (Dungeons and Dragons, etc.), I take voluminous notes. The other players and even GMs have said they find my notes useful, since I tend to take note of names, places, times, details, and funny dialogue that would otherwise be forgotten. So, I decided I'd like to clean them up and publish them for easy access.  
+
+Objectives:
+
+- I want my gamemates to have easy access to my notes.
+- I want to provide my friends outside the game with something entertaining to read.
+- Then I decided "I should make this extensible in case anybody else wants to use it, or if nothing else, because it's good practice of the software dev lifecycle and makes it a little more technically challenging than just throwing a blog together."
+  - (This may have been foolish)
 
 2. **Do other tools exist that would solve this problem? If so, how is this different?**
+
+- *Google Drive* - I guess I could just share the folder I keep my notes in, but that leaves them rendered in plain text rather than Markdown, so they don't look quite as nice. :expressionless: Also I'm not sure how my gamemates' text editors handle line endings.
+- *Google Docs* - The next obvious option is to shove the notes through a Markdown renderer and upload them as PDFs or Google Docs or something. Problem with that is I frequently go back and change things (like when I misspell a name, which happens constantly), and I have to manually re-render and re-upload every freakin' time I do that. It adds a lot of overhead on my end.
+- *why don't you just take notes in word documents instead of markdown?* because my crusty old computers can barely run LibreOffice that's why. anyway word docs are less searchable, bloat the text with a bunch of extra useless bytes, and somehow manage to look godawful no matter how much or how little I do to them. markdown is lightweight and elegant and i get to look at pretty monokai colors while i'm working on it.
+
+What led me to choose Github Pages over another blog platform?
+
+- well first of all it's **free** with **no ads**
+- i don't have to sign up for anything
+- it renders markdown nicely right out of the box
+- I can build new features if I want, and don't have to include a bunch of stuff I don't want
+- gives me practice with a GitHub workflow, web design, etc.
+- did i mention it's free
+
 3. **Are there other products or tools that I can, should, or need to integrate with?**
 4. **What does success look like, and how will we measure it? (How do I know when it's complete?)**
 5. **Who will use this tool?**
