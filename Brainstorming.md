@@ -72,7 +72,7 @@ How will the finished site be structured?
 
 ## What should the overall site look like? How should it be laid out visually?
 
-## What should the landing page (with links to campaigns) look like?\
+## What should the landing page (with links to campaigns) look like?
 
 - How does it look with/without artwork?
 
