@@ -37,6 +37,14 @@
   - I want them to be auto-generated at build time. How do I do that?
   - How do I ensure they don't take over the entire entry?
     (Probably only generate one instance of each tooltip, the first time its trigger term occurs in the text.)
+- Multi-user content management
+  - If more than one person is providing content for the site, how does each user make submissions?
+    - What kind of content is submittable? (Comments? Annotations? Character profiles?)
+    - What makes this better than sharing campaign notes through a Google Doc?
+  - Do users need a GitHub account to contribute?
+    - Ideally no - I want basic contribution (e.g. chronicling, player journals, character pages) to be usable even by players (or GMs) with no proficiency in GitHub.
+    - But in that case, how is content actually managed? Do I need a full-blown CMS up in here?
+  - What options should the site admin have for content moderation?
 
 # Visual
 
