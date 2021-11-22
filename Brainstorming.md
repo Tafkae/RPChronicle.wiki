@@ -13,7 +13,7 @@ Objectives:
 - Then I decided "I should make this extensible in case anybody else wants to use it, or if nothing else, because it's good practice of the software dev lifecycle and makes it a little more technically challenging than just throwing a blog together."
   - (This may have been foolish)
 
-2. **Do other tools exist that would solve this problem? If so, how is this different?**
+**2. Do other tools exist that would solve this problem? If so, how is this different?**
 
 - *Google Drive* - I guess I could just share the folder I keep my notes in, but that leaves them rendered in plain text rather than Markdown, so they don't look quite as nice. :expressionless: Also I'm not sure how my gamemates' text editors handle line endings.
 - *Google Docs* - The next obvious option is to shove the notes through a Markdown renderer and upload them as PDFs or Google Docs or something. Problem with that is I frequently go back and change things (like when I misspell a name, which happens constantly), and I have to manually re-render and re-upload every freakin' time I do that. It adds a lot of overhead on my end.
@@ -28,15 +28,15 @@ What led me to choose Github Pages over another blog platform?
 - gives me practice with a GitHub workflow, web design, etc.
 - did i mention it's free
 
-3. **Are there other products or tools that I can, should, or need to integrate with?**
-4. **What does success look like, and how will we measure it? (How do I know when it's complete?)**
-5. **Who will use this tool?**
-6. **What value am I providing to users? Why would others be inclined to use the tool I'm creating?**
-7. **What risks exist if a poor-intentioned user has access to the product?**
-8. **Will I have access to users for research and testing?**
-9. **What should the timetable be for this project? What key dates exist?**
-10. **What are the expected deliverables?**
-11. **Will this be a solo project, or will I be collaborating with anyone?**
+**3. Are there other products or tools that I can, should, or need to integrate with?**
+**4. What does success look like, and how will I measure it? (How do I know when it's complete?)**
+**5. Who will use this tool?**
+**6. What value am I providing to users? Why would others be inclined to use the tool I'm creating?**
+**7. What risks exist if a poor-intentioned user has access to the product?**
+**8. Will I have access to users for research and testing?**
+**9. What should the timetable be for this project? What key dates exist?**
+**10. What are the expected deliverables?**
+**11. Will this be a solo project, or will I be collaborating with anyone?**
 
 # Audience
 
