@@ -1,20 +1,25 @@
 # Audience
 
-## Who, theoretically, will be using RPChronicle as their chronicling tool?
+## Intended users
 
+- Who, theoretically, will be using RPChronicle as their chronicling tool?
+  - ~~Obviously nobody's going to use it in practice, but shhh~~
 - It's designed for GitHub Pages, so presumably they have a GitHub account.
 - Might be the Game Master, a player, or more than one member of the group.
 
-## What skills does a user of RPChronicle need?
+## Skills needed
+
+What skills does a user of RPChronicle need?
 
 - Markdown (beginner)
 - GitHub Pages (beginner)
 - *(What else?)*
 
-## Can you use/maintain an instance of RPChronicle *without* a Git client?
+## Tools / software needed
 
-- You can modify Markdown files straight from the browser, I think, so conceivably yes?
-- But that would be pretty minimal, you'd have to use outside hosting for images for instance.
+- Can you use/maintain an instance of RPChronicle *without* a Git client?
+  - You can modify Markdown files straight from the browser, I think, so conceivably yes?
+  - But that would be pretty minimal, you'd have to use outside hosting for images for instance.
 
 # Technical
 
@@ -70,23 +75,32 @@ How will the finished site be structured?
 
 # Visual
 
-## What should the overall site look like? How should it be laid out visually?
+## Overall design
 
-## What should the landing page (with links to campaigns) look like?
+What should the overall site look like? How should it be laid out visually?
 
+## Landing page
+
+- What should the landing page (with links to campaigns) look like?
 - How does it look with/without artwork?
 
-## What should the PC list look like?
+## PC list
 
-## What should the NPC list look like?
+## NPC list
 
-## What should individual PC profiles look like?
+## PC profile pages
 
+- What should individual PC profiles look like?
 - I'm thinking like a character sheet, but it doesn't need *all* the data a character sheet would have, necessarily.
 - (Unless we want that.)
 
-## What should tooltips look like? What terms should have them?
+## Tooltips
 
-## What should chronicle entries look like? Paginated, or one long scroll?
+- What should tooltips look like?
+- What terms should have them?
 
-- If paginated, can the user manually insert page breaks? (Intuitively I'd do this at horizontal lines - does that require processing before it goes to Markdown parsing, though? Or after?)
+## Chronicle entries
+
+- What should chronicle entries look like?
+- Paginated, or one long scroll? (Or have the option to choose either?)
+  - If paginated, can the user manually insert page breaks? (Intuitively I'd do this at horizontal lines - does that require processing before it goes to Markdown parsing, though? Or after?)
