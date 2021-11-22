@@ -29,13 +29,21 @@ What led me to choose Github Pages over another blog platform?
 - did i mention it's free
 
 **3. Are there other products or tools that I can, should, or need to integrate with?**
+
 **4. What does success look like, and how will I measure it? (How do I know when it's complete?)**
+
 **5. Who will use this tool?**
+
 **6. What value am I providing to users? Why would others be inclined to use the tool I'm creating?**
+
 **7. What risks exist if a poor-intentioned user has access to the product?**
+
 **8. Will I have access to users for research and testing?**
+
 **9. What should the timetable be for this project? What key dates exist?**
+
 **10. What are the expected deliverables?**
+
 **11. Will this be a solo project, or will I be collaborating with anyone?**
 
 # Audience
