@@ -1,3 +1,24 @@
+# Goals and Direction
+
+*Cherry-picked and paraphrased from [here](https://spin.atomicobject.com/2020/01/24/new-software-project-questions/)*
+
+### 1. What problem am I trying to solve? Why?
+
+> Whenever I play in a tabletop role-playing game (Dungeons and Dragons, etc.), I take voluminous notes. The other players and even GMs have said they find my notes useful, since I tend to take note of names, places, times, details, and funny dialogue that would otherwise be forgotten. So, I decided I'd like to clean them up and publish them for easy access.  
+> 
+> My objectives 
+
+2. **Do other tools exist that would solve this problem? If so, how is this different?**
+3. **Are there other products or tools that I can, should, or need to integrate with?**
+4. **What does success look like, and how will we measure it? (How do I know when it's complete?)**
+5. **Who will use this tool?**
+6. **What value am I providing to users? Why would others be inclined to use the tool I'm creating?**
+7. **What risks exist if a poor-intentioned user has access to the product?**
+8. **Will I have access to users for research and testing?**
+9. **What should the timetable be for this project? What key dates exist?**
+10. **What are the expected deliverables?**
+11. **Will this be a solo project, or will I be collaborating with anyone?**
+
 # Audience
 
 ## Intended users
