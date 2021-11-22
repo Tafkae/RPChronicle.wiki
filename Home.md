@@ -2,7 +2,7 @@ Welcome to the RPChronicle wiki!
 
 # What goes here
 
-- Ideas
+- [Ideas](https://github.com/Tafkae/RPChronicle/wiki/Brainstorming)
 - Plans
 - Dev diaries
 - As-builts
